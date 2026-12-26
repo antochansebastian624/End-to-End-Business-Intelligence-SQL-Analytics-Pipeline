@@ -18,16 +18,18 @@ Delivered item revenue for Jan–Aug 2018 was **141% higher** than for Jan–Aug
 
 **1. Retention is very low in every cohort.** No monthly cohort has as much as 1% of its customers buying in any later month. Later purchases add only a few percent to first-month revenue.
 
-![Cohort heatmap](reports/figures/02_cohort_retention_heatmap.png)
-![Cumulative revenue](reports/figures/03_cumulative_revenue.png)
-![Churn](reports/figures/04_cohort_churn.png)
+<img width="1300" height="910" alt="02_cohort_retention_heatmap" src="https://github.com/user-attachments/assets/b1e47d51-547d-49b9-acd8-35e1dc687184" />
+<img width="1300" height="585" alt="03_cumulative_revenue" src="https://github.com/user-attachments/assets/8d48137e-5021-40f8-84af-29e416b7042f" />
+<img width="1300" height="585" alt="04_cohort_churn" src="https://github.com/user-attachments/assets/969b8ccd-63fe-4bf1-8c56-4c1b90f855cd" />
+
 
 **2. Order anomalies cluster around identifiable periods.** 28 days have |robust z| ≥ 4.
 - Black Friday, 24 Nov 2017: 1,147 orders against a same-weekday median of 134.
 - 21–31 May 2018: orders were 44% below baseline. This coincides with Brazil's national truckers' strike, which is outside knowledge and not tested by this data.
 - Other flags (for example 21 and 26 June 2017) have no explanation here; check them against platform logs.
 
-![Anomalies](reports/figures/05_daily_anomalies.png)
+<img width="1300" height="585" alt="05_daily_anomalies" src="https://github.com/user-attachments/assets/33bb50f1-c3b4-45ed-9800-90126117c87c" />
+
 
 **3. The Feb–Mar 2018 lateness spike was mainly a transit problem.** Compared with Jun 2017–Jan 2018:
 - The late rate rose from 6.1% to 16.6%.
@@ -35,7 +37,7 @@ Delivered item revenue for Jan–Aug 2018 was **141% higher** than for Jan–Aug
 - RJ, SP and MG account for 58% of the excess late orders (summing states that got worse).
 - Across the whole period, late orders average 2.27 stars and on-time orders 4.29.
 
-![Delivery and reviews](reports/figures/06_late_rate_reviews.png)
+<img width="1300" height="780" alt="06_late_rate_reviews" src="https://github.com/user-attachments/assets/06f51a43-0fe1-435a-9f0f-6226f8a8e18b" />
 
 **4. A bad first experience goes with fewer repeats, but does not explain the low retention.**
 
@@ -46,7 +48,8 @@ Delivered item revenue for Jan–Aug 2018 was **141% higher** than for Jan–Aug
 
 Even the best group repeats at under 2%. These are associations, not causal effects.
 
-![Drivers](reports/figures/07_repeat_drivers.png)
+<img width="1300" height="910" alt="07_repeat_drivers" src="https://github.com/user-attachments/assets/b68a9332-7890-42b9-92fd-c77561d36716" />
+
 
 ## Recommendations
 | # | Action | Evidence | How to judge it |
